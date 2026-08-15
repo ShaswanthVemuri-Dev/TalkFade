@@ -1,0 +1,2 @@
+d62b82e8104aeeef152925758a3dc3d7a39efce210b265acd83ac024ad538dff  TalkFade-1.2.0-windows-installer.exe
+254f6ef77b0cd92cc0b519588c750178340f5fc72dfd332b526dcb2186c7f249  TalkFade.exe
